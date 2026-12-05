@@ -1,0 +1,21 @@
+#!/bin/sh
+
+case "$1" in
+start)
+	echo "Loading aesdchar"
+	modprobe aesdchar
+
+	major=$(awk '$2=="aesdchar" {print $1}' /proc/devices)
+    mknod /dev/aesdchar c "$major" 0
+	chmod 666 /dev/aesdchar
+    ;;
+stop)
+	echo "Unloading aesdchar"
+	rmmod aesdchar
+	rm -f /dev/aesdchar
+	;;
+*)
+	echo "Usage: $0 {start|stop}" >&2
+	exit 1
+	;;
+esac
