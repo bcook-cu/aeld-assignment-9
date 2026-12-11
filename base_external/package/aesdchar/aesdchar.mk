@@ -4,7 +4,7 @@
 #
 ##############################################################
 
-AESDCHAR_VERSION = '90d2074ff5d4682b8e9631df0967b43389f97b79'
+AESDCHAR_VERSION = 'd44b40c9c99848fcb2c60d7bf6bba1b1b3dca512'
 AESDCHAR_SITE = 'git@github.com:bcook-cu/aeld-assignment-3-and-later.git'
 AESDCHAR_SITE_METHOD = git
 AESDCHAR_GIT_SUBMODULES = YES
